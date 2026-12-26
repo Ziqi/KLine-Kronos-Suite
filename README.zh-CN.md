@@ -8,7 +8,6 @@
 
 零第三方依赖的 **点时防泄漏（Point-in-Time `t <= T0`）确定性金融时序清洗引擎**：提供未来函数体检（`leakage-audit`）、多市场（美股 `US` · 加密货币 `Crypto` · 港股 `HK` · A股 `CN`）右闭合 `1m -> 5m` 聚合与通用 JSONL 滑动窗口导出（兼容 `Chronos` / `TimesFM` / [Kronos](https://github.com/shiyu-coder/Kronos)）。
 
-> **模型提取，代码裁决。**  
 > 金融时序模型仅在纯标准库代码完成严格右闭合标签对齐（`09:31..09:35 -> 09:35`）、点时边界（`t <= T0`）核验、OHLCVA 单调性质检与 `SHA-256` 数据清单封签后方准读取样本窗口。
 
 ![KLine Kronos Suite 零配置终端演示](./assets/terminal-demo.svg)

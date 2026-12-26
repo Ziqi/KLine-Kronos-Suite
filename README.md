@@ -8,7 +8,6 @@
 
 Zero-dependency deterministic **point-in-time (`t <= T0`) financial OHLCV time-series hygiene engine**, look-ahead bias auditor (`leakage-audit`), multi-market right-closed `1m -> 5m` aggregator (`US` · `Crypto` · `HK` · `CN`), and universal JSONL sliding-window exporter (`Chronos` / `TimesFM` / [Kronos](https://github.com/shiyu-coder/Kronos)).
 
-> **Models extract; deterministic code decides.**  
 > Time-series models consume windows only after pure standard-library code enforces strict right-closed bar labels (`09:31..09:35 -> 09:35`), point-in-time (`t <= T0`) session boundaries, OHLCVA monotonicity, and `SHA-256` dataset manifests.
 
 ![KLine Kronos Suite Terminal Demo](./assets/terminal-demo.svg)
